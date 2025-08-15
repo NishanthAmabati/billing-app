@@ -1,0 +1,7 @@
+`app/layout.tsx` - Root layout with global styles
+`app/page.tsx` - Dashboard (home page)
+`app/customers/page.tsx` - Customers page
+`app/items/page.tsx` - Items page
+`app/orders/page.tsx` - Orders page
+`app/bills/page.tsx` - Bills page
+`components/Navigation.tsx` - Shared navigation component

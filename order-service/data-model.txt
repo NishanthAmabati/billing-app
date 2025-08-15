@@ -1,0 +1,19 @@
+This order service will manage customers and orders, storing them in the mongodb database.
+
+A customer in mongodb:
+{
+	"customer_id": "",
+	"name": "",
+	"phone": "",
+	"discount_percentage": ""
+}
+
+An order in mongodb:
+{
+	"order_id": "",
+	"customer_id": "",
+	"items": [
+		{"name": "", "quantity": "", "price_per_unit": ""}
+	],
+	"created_at": ""
+}

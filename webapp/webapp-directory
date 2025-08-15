@@ -1,0 +1,28 @@
+webapp/
+├── backend/
+│   ├── services/
+│   │   ├── __init__.py
+│   │   ├── api.py
+│   ├── main.py
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── CustomerList.jsx
+│   │   │   ├── ItemList.jsx
+│   │   │   ├── OrderList.jsx
+│   │   │   ├── BillList.jsx
+│   │   ├── App.jsx
+│   │   ├── main.jsx
+│   ├── index.html
+│   ├── vite.config.js
+│   ├── package.json
+│   ├── tailwind.config.js
+│   ├── postcss.config.js
+├── docker-compose.yml
+
+
+mkdir -p webapp/backend/services webapp/frontend/src/components
+touch webapp/backend/services/__init__.py webapp/backend/services/api.py webapp/backend/main.py
+touch webapp/frontend/src/components/CustomerList.jsx webapp/frontend/src/components/ItemList.jsx
+touch webapp/frontend/src/components/OrderList.jsx webapp/frontend/src/components/BillList.jsx
+touch webapp/frontend/src/App.jsx webapp/frontend/src/main.jsx
