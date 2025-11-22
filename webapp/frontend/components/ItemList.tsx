@@ -136,7 +136,6 @@ export default function ItemList() {
 
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-2">
-              <DollarSign className="w-4 h-4 inline mr-1" />
               Price per Unit (₹)
             </label>
             <input
@@ -253,7 +252,6 @@ export default function ItemList() {
                   </td>
                   <td>
                     <div className="flex items-center space-x-1">
-                      <DollarSign className="w-4 h-4 text-gray-400" />
                       <span className="font-semibold text-green-600">
                         ₹{Number.parseFloat(item.price_per_unit.toString()).toFixed(2)}
                       </span>

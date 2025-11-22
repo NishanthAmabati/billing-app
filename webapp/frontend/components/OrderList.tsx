@@ -28,7 +28,7 @@ interface Item {
 
 interface OrderItem {
   item_id: string
-  quantity: number
+  quantity: float
 }
 
 export default function OrderList() {
@@ -95,7 +95,7 @@ export default function OrderList() {
   const handleItemChange = (index: number, field: keyof OrderItem, value: string) => {
     const newItems = [...orderItems]
     if (field === "quantity") {
-      newItems[index][field] = Number.parseInt(value) || 0
+      newItems[index][field] = Number.parseFloat(value) || 0
     } else {
       newItems[index][field] = value
     }
